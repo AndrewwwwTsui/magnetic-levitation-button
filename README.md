@@ -18,3 +18,7 @@ The challenge is setting the press threshold so that normal levitation movement 
 ## Scope and credit
 
 The reference schematic is titled *下推式磁悬浮原理图* (Rev. 1.0), dated June 12, 2023, and credits **lililil** in its title block. I have not verified a redistribution license, so the schematic is not included here. This page documents the prototype demonstration and the design I studied, without claiming authorship of the reference circuit.
+
+## Reproduction and checks
+
+See [build and validation notes](BUILD-NOTES.md) for the functional diagram and bench checklist. The [Python threshold analyzer](analyze_press_threshold.py) checks a labeled CSV of sensor readings; it is a new test helper, not the original firmware.
