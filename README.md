@@ -2,6 +2,10 @@
 
 Can a button float at rest and still register a press? This project explores a contactless input that uses magnetic levitation instead of a conventional mechanical switch.
 
+## Prototype demo
+
+[Watch the 4-second bench demo](magnetic-button-demo.mp4). The close-up shows the floating cap, the coils below it, and a finger pressing the cap. It documents the mechanical demonstration, not electrical verification of the press-detection signal or measured performance.
+
 ## How the reference circuit is organized
 
 - **Position sensing:** A Hall sensor reads the magnetic field associated with the floating element.
@@ -11,6 +15,6 @@ Can a button float at rest and still register a press? This project explores a c
 
 The challenge is setting the press threshold so that normal levitation movement does not count as a press. A useful next validation would be to log the sensor output at rest and during repeated presses to see whether those ranges overlap.
 
-## Scope
+## Scope and credit
 
-These are project notes based on a reference schematic. This page does not claim original ownership of the circuit, a tested prototype, or measured performance. The original schematic is not redistributed here because its author and redistribution terms have not been verified.
+The reference schematic is titled *下推式磁悬浮原理图* (Rev. 1.0), dated June 12, 2023, and credits **lililil** in its title block. I have not verified a redistribution license, so the schematic is not included here. This page documents the prototype demonstration and the design I studied, without claiming authorship of the reference circuit.
