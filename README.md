@@ -8,17 +8,18 @@ Can a button float at rest and still register a press? This project explores a c
 
 ## How the reference circuit is organized
 
-- **Position sensing:** A Hall sensor reads the magnetic field associated with the floating element.
-- **Levitation control:** A feedback loop uses that signal to adjust a coil through an H-bridge.
-- **Press detection:** A separate sensing circuit looks for the floating element to move past a threshold, so the button can register intentional travel.
-- **Thermal protection:** The reference schematic includes a normally closed thermal cutoff.
+- **Position sensing:** Hall sensors read the magnetic field associated with the floating element.
+- **Levitation control:** Feedback adjusts the coils through H-bridge drivers.
+- **Press detection:** A separate comparator circuit detects movement past a threshold.
+- **Thermal protection:** The reference schematic includes a normally closed thermal switch labeled 65 °C.
 
 The challenge is setting the press threshold so that normal levitation movement does not count as a press. A useful next validation would be to log the sensor output at rest and during repeated presses to see whether those ranges overlap.
 
-## Scope and credit
+## References and credit
 
-The reference schematic is titled *下推式磁悬浮原理图* (Rev. 1.0), dated June 12, 2023, and credits **lililil** in its title block. I have not verified a redistribution license, so the schematic is not included here. This page documents the prototype demonstration and the design I studied, without claiming authorship of the reference circuit.
+- **Reference circuit:** *Bottom-Push Magnetic Levitation Schematic* (Rev. 1.0, June 12, 2023), credited to **lililil** in the title block. The schematic itself is not mirrored because I could not verify redistribution terms for that revision.
+- **Video and build references:** Black Fruit Studio (黑果工作室) published a [levitation principles video](https://www.bilibili.com/video/BV1U94y1F7v3/?share_source=copy_web&vd_source=3caee53921c1f0944496bd5419044d2f) and an [assembly walkthrough](https://www.bilibili.com/video/BV1S64y1K7jt/). The video description explains how to get the studio’s project materials. These links are study references and do not establish the origin or license of the exact schematic revision above.
 
 ## Reproduction and checks
 
-See [build and validation notes](BUILD-NOTES.md) for the functional diagram and bench checklist. The [Python threshold analyzer](analyze_press_threshold.py) checks a labeled CSV of sensor readings; it is a new test helper, not the original firmware.
+See [build and validation notes](BUILD-NOTES.md) for the functional diagram and bench checklist. The [Python threshold analyzer](analyze_press_threshold.py) checks a labeled CSV of sensor readings; it is a separate test helper, not device firmware.
